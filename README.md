@@ -2,7 +2,7 @@
 
 Senior software engineer · AI automation
 
-Production software since 2017. Mobile and web products, and automation systems built around validation, integrations, retries, and review.
+Production software since 2017. AI automation since 2024, with n8n, AI agents, RAG, and MCP, alongside mobile and web products.
 
 ## Selected work
 
